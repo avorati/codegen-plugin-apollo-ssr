@@ -44,6 +44,10 @@
     "type": "git",
     "url": "https://github.com/avorati/codegen-plugin-apollo-ssr.git"
   },
+  "homepage": "https://github.com/avorati/codegen-plugin-apollo-ssr",
+  "bugs": {
+    "url": "https://github.com/avorati/codegen-plugin-apollo-ssr/issues"
+  },
   "peerDependencies": {
     "@apollo/client": "^3.0.0",
     "@graphql-codegen/cli": "^5.0.0 || ^6.0.0",
